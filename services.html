@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — Java Full Stack Developer</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:linear-gradient(90deg,#7c3aed,#06b6d4);
+      font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;
+    }
+    body{margin:0;min-height:100vh;background:radial-gradient(1000px 400px at 10% 10%, rgba(124,58,237,.08), transparent), var(--bg);color:#e6eef8}
+    .container{max-width:1100px;margin:auto;padding:30px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+    .logo{width:50px;height:50px;border-radius:12px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-weight:600}
+    nav a:hover{color:#fff}
+
+    h1{margin:0 0 6px 0}
+    p.lead{color:var(--muted);max-width:700px}
+
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .service{background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.01));
+      border:1px solid rgba(255,255,255,.04);padding:20px;border-radius:14px;transition:.3s}
+    .service:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(0,0,0,.6)}
+    .icon{width:46px;height:46px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+
+    .service h3{margin:0 0 8px 0;font-size:18px}
+    .service p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+
+    .cta{margin-top:40px;padding:30px;text-align:center;border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.04)}
+    .btn{display:inline-block;margin-top:12px;padding:12px 18px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+
+    footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px}
+
+    @media(max-width:900px){.services{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.services{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="logo">JS</div>
+        <div>
+          <strong>Shivam Yadav</strong><br>
+          <small class="muted">Java Full Stack Developer</small>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section>
+      <h1>My Services</h1>
+      <p class="lead">As a Java Full Stack Developer, I provide complete end‑to‑end development solutions — from designing backend APIs to crafting modern, responsive user interfaces.</p>
+
+      <div class="services">
+        <div class="service">
+          <div class="icon">API</div>
+          <h3>Backend Development</h3>
+          <p>Building scalable and secure REST APIs using Java, Spring Boot, Spring Security, Hibernate, and Microservices architecture.</p>
+        </div>
+
+        <div class="service">
+          <div class="icon">UI</div>
+          <h3>Frontend Development</h3>
+          <p>Creating responsive and dynamic user interfaces using HTML, CSS, JavaScript, React, and Bootstrap/Tailwind.</p>
+        </div>
+
+        <div class="service">
+          <div class="icon">DB</div>
+          <h3>Database Design</h3>
+          <p>Designing efficient databases using MySQL, PostgreSQL, and MongoDB with optimized queries and indexing.</p>
+        </div>
+
+        <div class="service">
+          <div class="icon">API</div>
+          <h3>Microservices</h3>
+          <p>Developing independent, scalable microservices using Spring Cloud, Docker, and REST architecture.</p>
+        </div>
+
+        <div class="service">
+          <div class="icon">🛡</div>
+          <h3>Security & Authentication</h3>
+          <p>Implementing JWT, OAuth2, role-based authentication, and API security using Spring Security.</p>
+        </div>
+
+        <div class="service">
+          <div class="icon">☁</div>
+          <h3>Deployment & DevOps</h3>
+          <p>Deploying applications using AWS, Linux, Docker, CI/CD pipelines (GitHub Actions / Jenkins).</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <h2>Need a full stack solution for your project?</h2>
+      <p style="color:var(--muted)">Let's work together to bring your idea to life.</p>
+      <a href="mailto:shivam@example.com" class="btn">Contact Me</a>
+    </div>
+
+    <footer>
+      © 2025 Shivam Yadav — Java Full Stack Developer
+    </footer>
+  </div>
+</body>
+</html>

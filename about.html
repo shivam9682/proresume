@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Java Full Stack Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f1724;
+      --card: #0b1220;
+      --muted: #94a3b8;
+      --accent: linear-gradient(90deg,#7c3aed,#06b6d4);
+      --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.02);
+      --success: #10b981;
+      --danger: #ef4444;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:radial-gradient(1200px 400px at 10% 10%, rgba(124,58,237,0.08), transparent), radial-gradient(900px 300px at 90% 90%, rgba(6,182,212,0.04), transparent), var(--bg); color:#e6eef8;-webkit-font-smoothing:antialiased}
+
+    .container{max-width:1100px;margin:32px auto;padding:28px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 10px 30px rgba(2,6,23,0.7);}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-weight:600}
+    nav a:hover{color:#fff}
+
+    .grid{display:grid;grid-template-columns:360px 1fr;gap:22px}
+
+    /* Sidebar */
+    .sidebar{background:linear-gradient(180deg,var(--glass),var(--glass-2));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .avatar{width:100%;height:260px;border-radius:10px;background:linear-gradient(180deg,#111827,#0b1220);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+    h1{margin:0 0 8px 0;font-size:22px}
+    .subtitle{color:var(--muted);margin-bottom:14px}
+    .badges{display:flex;gap:8px;flex-wrap:wrap}
+    .badge{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-weight:600;color:var(--muted);font-size:13px}
+
+    .skill{margin:12px 0}
+    .skill .label{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+    .bar{height:10px;background:rgba(255,255,255,0.03);border-radius:999px;margin-top:8px;overflow:hidden}
+    .bar > i{display:block;height:100%;border-radius:999px;background:var(--accent);width:60%}
+
+    /* Main */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .summary{line-height:1.6;color:#dbe9ff}
+    .section{margin-top:18px}
+    .section h3{margin:0 0 12px 0}
+
+    .tech-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .tech{padding:10px;border-radius:8px;background:rgba(255,255,255,0.02);text-align:center;font-weight:600;font-size:13px;color:var(--muted)}
+
+    .timeline{display:flex;flex-direction:column;gap:12px}
+    .item{padding:12px;border-radius:8px;background:rgba(255,255,255,0.02);border-left:4px solid rgba(255,255,255,0.03)}
+    .item h4{margin:0;font-size:15px}
+    .item p{margin:6px 0 0 0;color:var(--muted);font-size:13px}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .project{padding:12px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .project h4{margin:0 0 6px 0}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+
+    .contact-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:700}
+
+    footer{display:flex;justify-content:space-between;align-items:center;margin-top:20px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .grid{grid-template-columns:1fr;}
+      .avatar{height:200px}
+      .projects{grid-template-columns:1fr}
+      .tech-grid{grid-template-columns:repeat(3,1fr)}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">JS</div>
+        <div>
+          <div style="font-weight:700">Shivam Yadav</div>
+          <div style="font-size:12px;color:var(--muted)">Java Full Stack Developer</div>
+        </div>
+      </div>
+      <nav>
+          <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="grid">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="avatar">
+          <!-- Replace with an actual image -->
+          <div>
+            <div style="font-size:18px;font-weight:700"><img src="photo.jpg" alt="" height="250" style="border: 30px;"></div>
+            
+            
+          </div>
+        </div>
+
+        <div style="padding-top:12px">
+          <h1>Java Full Stack Developer</h1>
+          <div class="subtitle">Building scalable backends and responsive frontends — Spring Boot • React • SQL</div>
+
+          <div class="badges">
+            <div class="badge">Open to work</div>
+            <div class="badge">5+ yrs exp</div>
+            <div class="badge">Remote/Hybrid</div>
+          </div>
+
+          <div class="section">
+            <h3>Contact</h3>
+            <div style="color:var(--muted);font-size:14px">Email: <strong>shivam@example.com</strong></div>
+            <div style="color:var(--muted);font-size:14px">Location: New Delhi, India</div>
+            <div style="margin-top:10px" class="contact-row">
+              <a class="btn" href="mailto:shivam@example.com">Email</a>
+              <a class="btn" href="#projects">Portfolio</a>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>Core Skills</h3>
+            <div class="skill">
+              <div class="label"><span>Java / Spring Boot</span><span>90%</span></div>
+              <div class="bar"><i style="width:90%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="label"><span>React/JavaScript</span><span>80%</span></div>
+              <div class="bar"><i style="width:80%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="label"><span>MySQL</span><span>78%</span></div>
+              <div class="bar"><i style="width:78%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="label"><span>microservices & Cloud</span><span>70%</span></div>
+              <div class="bar"><i style="width:70%"></i></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <section>
+        <div class="card" id="about">
+          <h2 style="margin:0 0 8px 0">About Me</h2>
+          <div class="summary">I am a Java Full Stack Developer who designs and implements end-to-end web applications. I enjoy turning complex problems into elegant, scalable solutions — building secure RESTful APIs with Spring Boot and crafting responsive user interfaces with React. I follow TDD practices, write clean, maintainable code, and love mentoring junior engineers. I have worked across e-commerce, fintech and SaaS domains.</div>
+
+          <div class="section" id="skills">
+            <h3>Tech Stack</h3>
+            <div class="tech-grid">
+              <div class="tech">Java</div>
+              <div class="tech">Spring Boot</div>
+              <div class="tech">Spring Security</div>
+              <div class="tech">Hibernate / JPA</div>
+              <div class="tech">React</div>
+              <div class="tech">JavaScript</div>
+              <div class="tech">MySQL</div>
+              <div class="tech">Jsp/Servlet</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card section" id="experience">
+          <h3>Experience</h3>
+          <div class="timeline">
+            <div class="item">
+              <h4>Senior Java Full Stack Developer — Intern at DigiCOders pvt.ltd </h4>
+              <p>Led backend services, migrated monolith to microservices, improved API performance by 45%.</p>
+            </div>
+            
+          </div>
+        </div>
+
+        <div class="card section" id="projects">
+          <h3>Selected Projects</h3>
+          <div class="projects">
+            <div class="project">
+              <h4>Inventory Manager</h4>
+              <p>Spring Boot microservices + React dashboard. Implemented real-time stock updates and role-based access control.</p>
+            </div>
+            <div class="project">
+              <h4>Payments Gateway</h4>
+              <p>Secure payment processing service with idempotent APIs, Kafka events, and fault-tolerant flows.</p>
+            </div>
+            <div class="project">
+              <h4>Analytics Dashboard</h4>
+              <p>React + D3 visualizations with a Spring Boot analytics API and scheduled ETL jobs.</p>
+            </div>
+            <div class="project">
+              <h4>Customer Portal</h4>
+              <p>Monolith to microservices migration, added SSO and performance tuning for 10x traffic.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card section" id="education">
+          <h3>Education & Certifications</h3>
+          <div style="color:var(--muted);font-size:14px">BCA, Computer Science — IGNOU</div>
+          <div style="color:var(--muted);font-size:14px">Diploma, Computer Science — BTEUP</div>
+         
+        </div>
+
+        <div class="card section" id="contact">
+          <h3>Get in touch</h3>
+          <p style="color:var(--muted)">I'm available for new roles and collaborations. Let's build something great together.</p>
+          <div style="margin-top:12px">
+            <a class="btn" href="ssivamyadav0123@gmail.com">Email Me</a>
+            <a class="btn" href="shivam (1).pdf" style="margin-left:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);">Download CV</a>
+          </div>
+        </div>
+
+        <footer>
+          <div>© "Shivam Yadav" • Java Full Stack Developer</div>
+          <div>Last updated: Dec 2, 2025</div>
+        </footer>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

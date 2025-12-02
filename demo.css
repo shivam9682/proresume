@@ -1,0 +1,362 @@
+/* NAVBAR */
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    padding: 10px 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+/* Navbar links */
+.navbar a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: #333;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: #4292F7;
+}
+
+/* Hire me button in navbar */
+.signin {
+    padding: 8px 20px;
+    background-color: #4292F7;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signin:hover {
+    background-color: white;
+    color: #4292F7;
+    border: 1px solid #4292F7;
+}
+
+/* HERO SECTION LAYOUT */
+.main2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 120px;
+}
+
+/* LEFT SIDE TEXT */
+.text-box {
+    width: 50%;
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    line-height: 48px;
+}
+
+.highlight {
+    color: #4292F7;
+    font-weight: bold;
+}
+
+p {
+    font-size: 20px;
+    line-height: 32px;
+    margin-bottom: 30px;
+}
+
+/* HERO BUTTON */
+.hire-btn {
+    background-color: #4292F7;
+    color: white;
+    padding: 12px 28px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hire-btn:hover {
+    background-color: white;
+    color: #4292F7;
+    border: 1px solid #4292F7;
+}
+
+/* RIGHT SIDE IMAGE */
+.image-box img {
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+.main2{
+    border-bottom: 3px solid #4292F7;
+}
+/* Services Section */
+.services {
+    text-align: center;
+    padding: 80px 100px;
+    font-family: Arial, sans-serif;
+}
+
+.service-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* Service Boxes Layout */
+.service-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Each Service Box */
+.service-box {
+    background-color: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 30%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.service-box h3 {
+    color: #4292F7;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.service-box p {
+    color: #555;
+    line-height: 26px;
+}
+
+/* Hover Effect */
+.service-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+ /*Second section */
+
+
+/* About Section */
+.about-section {
+    width: 100%;
+    padding: 60px 0;
+    background-color: white;
+    
+}
+
+.about-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-img {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #007bff;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.about-content h3 {
+    font-size: 22px;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.about-btn {
+    padding: 12px 22px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.about-btn:hover {
+    background-color: white;
+    color: #007bff;
+    border: 2px solid #007bff;
+    transition: 0.4s;
+}
+/* blog section */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Blog Section */
+.blog-section {
+    width: 100%;
+    padding: 60px 0;
+    background: white;
+}
+
+.blog-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.blog-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.blog-card {
+    background-color: #fff;
+    width: 32%;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.blog-card h3 {
+    font-size: 20px;
+    margin: 15px;
+    color: #333;
+}
+
+.blog-card p {
+    font-size: 15px;
+    margin: 0 15px 15px 15px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.read-btn {
+    display: inline-block;
+    margin-left: 15px;
+    padding: 10px 18px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background-color: white;
+    color: #007bff;
+    border: 2px solid #007bff;
+}
+
+  /* contact section */
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.contact-section {
+    width: 100%;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #007bff;
+}
+
+.contact-form button {
+    padding: 12px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: white;
+    color: #007bff;
+    border: 2px solid #007bff;
+}

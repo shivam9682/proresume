@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Blog — Java Full Stack Developer</title>
+<style>
+:root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:linear-gradient(90deg,#7c3aed,#06b6d4);font-family:Inter,system-ui,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:#e6eef8}
+.container{max-width:1100px;margin:auto;padding:30px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:35px}
+.logo{width:50px;height:50px;border-radius:12px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-weight:600}
+nav a:hover{color:#fff}
+
+h1{margin-bottom:5px}
+.lead{color:var(--muted)}
+
+.blogs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.blog{background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.04);border-radius:14px;overflow:hidden;transition:.3s}
+.blog:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(0,0,0,.6)}
+.blog img{width:100%;height:180px;object-fit:cover}
+.content{padding:18px}
+.tag{display:inline-block;font-size:12px;background:#111827;color:#60a5fa;padding:4px 8px;border-radius:50px;margin-bottom:6px}
+.blog h3{margin:6px 0}
+.blog p{color:var(--muted);font-size:14px;line-height:1.6}
+.btn{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+
+@media(max-width:900px){.blogs{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.blogs{grid-template-columns:1fr}}
+
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div style="display:flex;gap:12px;align-items:center">
+    <div class="logo">JS</div>
+    <strong>Shivam Yadav</strong>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section>
+<h1>Developer Blog</h1>
+<p class="lead">Sharing knowledge, tutorials, and experience in Java Full Stack Development</p>
+
+<div class="blogs">
+
+  <div class="blog">
+    <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?q=80&w=600" />
+    <div class="content">
+      <span class="tag">Spring Boot</span>
+      <h3>How Spring Boot Works Internally</h3>
+      <p>Learn the internal working of Spring Boot including auto-configuration, starter dependencies, and embedded servers.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+
+  <div class="blog">
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=600" />
+    <div class="content">
+      <span class="tag">MySQL</span>
+      <h3>MySQL vs PostgreSQL</h3>
+      <p>A detailed comparison of MySQL and PostgreSQL for Java applications, performance, and scalability.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+
+  <div class="blog">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=600" />
+    <div class="content">
+      <span class="tag">React</span>
+      <h3>Integrating React with Spring Boot</h3>
+      <p>Step-by-step guide on connecting React frontend with Spring Boot backend using REST API.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+
+  <div class="blog">
+    <img src="java.jpg" />
+    <div class="content">
+      <span class="tag">Security</span>
+      <h3>JWT Authentication in Spring Boot</h3>
+      <p>Implement secure Role-Based Authentication using JWT tokens with Spring Security.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+
+  <div class="blog">
+    <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?q=80&w=600" />
+    <div class="content">
+      <span class="tag">Microservices</span>
+      <h3>Microservices Architecture Explained</h3>
+      <p>Understand Monolith vs Microservices architecture and when to use it in real-world apps.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+
+  <div class="blog">
+    <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=600" />
+    <div class="content">
+      <span class="tag">Career</span>
+      <h3>Roadmap to Become Java Full Stack Developer</h3>
+      <p>A complete learning roadmap from beginner to advanced Java full stack developer in 2025.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<footer>
+© 2025 Shivam Yadav — All Rights Reserved
+</footer>
+</div>
+</body>
+</html>
